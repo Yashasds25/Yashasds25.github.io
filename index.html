@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101720">
+  <title>Yashas Suresh — Robotics, Controls & Quality Engineering</title>
+  <meta name="description" content="Yashas Suresh is a robotics and mechanical engineer working across industrial controls, quality inspection, robotics, and manufacturing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="Yashas Suresh, back to top">
+        <span class="brand__stamp">YS</span>
+        <span class="brand__text">Yashas Suresh<span>Engineering portfolio</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span class="sr-only">Open menu</span></button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#work">Work <span>01</span></a>
+        <a href="#story">Story <span>02</span></a>
+        <a href="#skills">Capabilities <span>03</span></a>
+        <a href="#contact">Contact <span>04</span></a>
+        <a class="nav-resume" href="assets/Yashas_Resume.pdf" target="_blank" rel="noopener">Résumé <span>↗</span></a>
+      </nav>
+    </div>
+    <div class="reading-track" aria-hidden="true"><span id="progress"></span></div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-gridlines" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow hero-eyebrow"><span class="live-dot"></span> Newark, Delaware <span class="eyebrow-sep">/</span> Robotics · Controls · Quality</div>
+          <h1 id="heroTitle">I’ve worked both sides<br>of the <em>machine.</em></h1>
+          <p class="hero-intro">I’m Yashas, a mechanical engineer and robotics M.S. graduate. I’ve checked the parts a machine makes, and I’ve written the logic that moves it.</p>
+          <div class="hero-actions">
+            <a class="button button--signal" href="#work">Explore selected work <span>↓</span></a>
+            <a class="text-link" href="assets/Yashas_Resume.pdf" target="_blank" rel="noopener">Open résumé <span>↗</span></a>
+          </div>
+          <div class="hero-footnote"><span class="mono-label">CURRENT BENCH</span><span>MDR conveyor · CompactLogix 5380</span></div>
+        </div>
+
+        <figure class="console" aria-labelledby="consoleTitle">
+          <div class="console-top">
+            <div class="console-ident"><span class="console-mark">CA</span><div><strong id="consoleTitle">Shuttle sequence</strong><span>DEMO / MDR LINE 01</span></div></div>
+            <span class="console-state" aria-live="polite"><i></i><span id="hmiMode">AUTO</span></span>
+          </div>
+          <div class="console-screen"><canvas id="conveyor" width="560" height="260" role="img" aria-label="Animated conveyor shuttle with two photo eyes. Use the pause or resume button to control the sequence."></canvas></div>
+          <div class="console-readouts">
+            <div><span>PE · 01</span><strong><i class="led" id="ledPE1"></i><b id="txtPE1">CLEAR</b></strong></div>
+            <div><span>PE · 02</span><strong><i class="led" id="ledPE2"></i><b id="txtPE2">CLEAR</b></strong></div>
+            <div><span>MOTOR</span><strong id="txtMotor">FWD</strong></div>
+            <div><span>CYCLES</span><strong id="txtCycles">00</strong></div>
+          </div>
+          <div class="console-controls">
+            <button class="sim-toggle" id="simToggle" type="button" aria-pressed="false"><span class="sim-icon">Ⅱ</span><span>Pause sequence</span></button>
+            <label class="speed-control" for="speedControl"><span>Speed</span><input id="speedControl" type="range" min="0.5" max="1.7" step="0.1" value="1" aria-label="Conveyor simulation speed"><output id="speedValue" for="speedControl">1.0×</output></label>
+          </div>
+          <figcaption>Interactive sequence model · photo-eye interlocks reverse the shuttle at each end.</figcaption>
+        </figure>
+      </div>
+      <a class="hero-scroll" href="#snapshot"><span class="scroll-line"></span> Scroll to inspect</a>
+      <div class="hero-index mono-label" aria-hidden="true">PORTFOLIO / 2026</div>
+    </section>
+
+    <section class="snapshot" id="snapshot" aria-label="Career snapshot">
+      <div class="snapshot-inner">
+        <div class="snapshot-lead"><span class="mono-label">A QUICK READ</span><span>Hands-on work across people, parts &amp; machines.</span></div>
+        <div class="snapshot-stat"><strong>04<span>+</span></strong><span>years in industry<br>and internships</span></div>
+        <div class="snapshot-stat"><strong>06</strong><span>selected projects<br>across three fields</span></div>
+        <div class="snapshot-stat snapshot-degree"><strong>M.S.</strong><span>Robotics<br>University of Delaware · 2026</span></div>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><span class="section-kicker">01 / SELECTED WORK</span><h2>Built, measured,<br><em>made to work.</em></h2></div>
+          <p>Different tools, same question: does the system do what it should, every time?</p>
+        </div>
+        <div class="work-tools">
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All work <span>06</span></button>
+            <button class="filter" type="button" data-filter="controls" aria-pressed="false">Controls</button>
+            <button class="filter" type="button" data-filter="robotics" aria-pressed="false">Robotics</button>
+            <button class="filter" type="button" data-filter="quality" aria-pressed="false">Quality &amp; making</button>
+          </div>
+          <label class="project-search"><span class="search-symbol" aria-hidden="true">⌕</span><span class="sr-only">Search projects</span><input id="projectSearch" type="search" placeholder="Find a project" autocomplete="off"><kbd>/</kbd></label>
+        </div>
+        <div class="results-line"><span id="count" aria-live="polite">06 projects</span><span>SELECT A PROJECT TO OPEN ITS FIELD NOTE <span aria-hidden="true">↘</span></span></div>
+
+        <div class="project-grid" id="grid">
+          <article class="project-card project-card--wide" data-cat="controls" data-search="mdr conveyor controls plc ladder logic photo eyes interlocks automation">
+            <div class="project-art art-conveyor" aria-hidden="true"><svg viewBox="0 0 620 250"><defs><linearGradient id="beltGlow" x1="0" x2="1"><stop stop-color="#c9ff68" stop-opacity=".1"/><stop offset=".52" stop-color="#c9ff68" stop-opacity=".8"/><stop offset="1" stop-color="#c9ff68" stop-opacity=".1"/></linearGradient></defs><path d="M60 154H560" stroke="#263342" stroke-width="28" stroke-linecap="round"/><path d="M60 154H560" stroke="url(#beltGlow)" stroke-width="2"/><g fill="#5b6874"><circle cx="84" cy="154" r="8"/><circle cx="132" cy="154" r="8"/><circle cx="180" cy="154" r="8"/><circle cx="228" cy="154" r="8"/><circle cx="276" cy="154" r="8"/><circle cx="324" cy="154" r="8"/><circle cx="372" cy="154" r="8"/><circle cx="420" cy="154" r="8"/><circle cx="468" cy="154" r="8"/><circle cx="516" cy="154" r="8"/></g><path d="M100 72v64M520 72v64" stroke="#e96a4e" stroke-width="2" stroke-dasharray="5 6"/><rect x="88" y="50" width="24" height="22" rx="4" fill="#f2f0e8"/><rect x="508" y="50" width="24" height="22" rx="4" fill="#f2f0e8"/><g class="pallet-motion"><rect x="275" y="102" width="82" height="47" rx="5" fill="#c9ff68"/><path d="M290 111h52M290 120h52M290 129h52" stroke="#243021" opacity=".45"/></g><text x="79" y="42" fill="#a3adaf" font-size="12" font-family="monospace">PE01</text><text x="500" y="42" fill="#a3adaf" font-size="12" font-family="monospace">PE02</text><path d="M100 197h420" stroke="#25313d"/><text x="100" y="221" fill="#74818a" font-size="11" font-family="monospace">FEED</text><text x="474" y="221" fill="#74818a" font-size="11" font-family="monospace">RETURN</text></svg><span class="art-stamp">01 / LIVE MODEL</span></div>
+            <div class="project-body"><div class="project-meta"><span>CONTROLS · INDUSTRIAL AUTOMATION</span><span>01 — 06</span></div><h3>MDR conveyor shuttle</h3><p>A CompactLogix sequence that sends a pallet between two photo eyes, reverses at each end, and keeps motion inside a clear interlock.</p><div class="project-bottom"><div class="tag-row"><span>Studio 5000</span><span>Ladder logic</span><span>CompactLogix</span></div><button class="project-open" type="button" data-project-open aria-haspopup="dialog">Open field note <span>↗</span></button></div></div>
+          </article>
+
+          <article class="project-card" data-cat="robotics" data-search="kuka lbr iiwa trajectory planning robotics matlab aruco vision 7 dof">
+            <div class="project-art art-trajectory" aria-hidden="true"><svg viewBox="0 0 460 230"><path class="trajectory-path" d="M68 168C120 24 330 24 392 168"/><path d="M68 168h324" stroke="#263342" stroke-width="2"/><g class="trajectory-points"><circle cx="68" cy="168" r="8"/><circle cx="230" cy="74" r="8"/><circle cx="392" cy="168" r="8"/></g><path d="M68 180v20m324-20v20M58 200h344" stroke="#586773" stroke-width="2"/><rect x="59" y="180" width="18" height="20" rx="2" fill="none" stroke="#eff1e9"/><rect x="383" y="180" width="18" height="20" rx="2" fill="none" stroke="#eff1e9"/><text x="210" y="52" fill="#c9ff68" font-size="13" font-family="monospace">v = 0</text><text x="46" y="222" fill="#74818a" font-size="10" font-family="monospace">P₁</text><text x="382" y="222" fill="#74818a" font-size="10" font-family="monospace">P₃</text></svg><span class="art-stamp">02 / MOTION</span></div>
+            <div class="project-body"><div class="project-meta"><span>ROBOTICS · MANIPULATION</span><span>02 — 06</span></div><h3>KUKA iiwa trajectory planning</h3><p>Camera-based ArUco targets, smooth multi-waypoint motion, fixed tool orientation, and joint-limit checks for a 7-DOF arm.</p><div class="project-bottom"><div class="tag-row"><span>MATLAB</span><span>ArUco</span><span>7-DOF</span></div><button class="project-open" type="button" data-project-open aria-haspopup="dialog">Open field note <span>↗</span></button></div></div>
+          </article>
+
+          <article class="project-card project-card--photo" data-cat="robotics" data-search="autonomous driving mapping lidar 3d lanelet2 kiss-icp ros2 point cloud">
+            <a class="project-art art-photo" href="assets/projects/lidar-3d-map.jpg" target="_blank" rel="noopener" aria-label="Open LiDAR map image"><img src="assets/projects/lidar-3d-map.jpg" alt="3D LiDAR point cloud map of a street with a Lanelet2 lane overlay" loading="lazy"><span class="art-stamp">03 / MAPPING</span><span class="image-zoom" aria-hidden="true">↗</span></a>
+            <div class="project-body"><div class="project-meta"><span>ROBOTICS · MAPPING</span><span>03 — 06</span></div><h3>An offline mapping pipeline</h3><p>ROS 2, KISS-ICP and Lanelet2 turn recorded drives into maps for autonomous driving. I owned the 3D mapping stage and PCD export.</p><div class="project-bottom"><div class="tag-row"><span>ROS 2</span><span>KISS-ICP</span><span>PCL</span></div><button class="project-open" type="button" data-project-open aria-haspopup="dialog">Open field note <span>↗</span></button></div></div>
+          </article>
+
+          <article class="project-card project-card--photo" data-cat="robotics" data-search="camera lidar fusion object range yolo ros2 opencv sensor perception">
+            <a class="project-art art-photo" href="assets/projects/lidar-camera-fusion.jpg" target="_blank" rel="noopener" aria-label="Open camera and LiDAR fusion image"><img src="assets/projects/lidar-camera-fusion.jpg" alt="LiDAR points projected onto a street camera image, coloured by distance" loading="lazy"><span class="art-stamp">04 / PERCEPTION</span><span class="image-zoom" aria-hidden="true">↗</span></a>
+            <div class="project-body"><div class="project-meta"><span>ROBOTICS · PERCEPTION</span><span>04 — 06</span></div><h3>Camera + LiDAR range</h3><p>A ROS 2 node projects LiDAR onto camera detections, synchronizes sensor streams, and estimates the distance to each detected object.</p><div class="project-bottom"><div class="tag-row"><span>YOLOv8</span><span>OpenCV</span><span>Python</span></div><button class="project-open" type="button" data-project-open aria-haspopup="dialog">Open field note <span>↗</span></button></div></div>
+          </article>
+
+          <article class="project-card" data-cat="quality" data-search="beml metro coach quality inspection measurement gauges pneumatics fluid power systems testing">
+            <div class="project-art art-gauge" aria-hidden="true"><svg viewBox="0 0 460 230"><path d="M112 172a118 118 0 0 1 236 0" fill="none" stroke="#27343e" stroke-width="18" stroke-linecap="round"/><path d="M230 54a118 118 0 0 1 83 34" fill="none" stroke="#c9ff68" stroke-width="18" stroke-linecap="round"/><path class="gauge-needle" d="M230 172l54-97" stroke="#f27050" stroke-width="4" stroke-linecap="round"/><circle cx="230" cy="172" r="10" fill="#f2f0e8"/><path d="M107 172h246" stroke="#64717b"/><text x="197" y="207" fill="#c9ff68" font-size="13" font-family="monospace">IN TOL</text><g fill="#9ea8aa" font-family="monospace" font-size="10"><text x="105" y="190">−</text><text x="344" y="190">+</text><text x="215" y="44">QC / 08</text></g></svg><span class="art-stamp">05 / INSPECTION</span></div>
+            <div class="project-body"><div class="project-meta"><span>QUALITY · RAIL</span><span>05 — 06</span></div><h3>Metro coach inspection</h3><p>Precision measurement and sensor-based inspection, plus pneumatic and fluid-power systems testing at BEML. Inspection consistency improved 18%.</p><div class="project-bottom"><div class="tag-row"><span>Inspection</span><span>Systems test</span><span>SAP</span></div><button class="project-open" type="button" data-project-open aria-haspopup="dialog">Open field note <span>↗</span></button></div></div>
+          </article>
+
+          <article class="project-card" data-cat="quality" data-search="cnc cad manufacturing spark plug housing machining gauges design engineering">
+            <div class="project-art art-cnc" aria-hidden="true"><svg viewBox="0 0 460 230"><path d="M135 72h190v110H135z" fill="#293641" stroke="#7c8991" stroke-width="2"/><circle cx="230" cy="126" r="36" fill="#101720" stroke="#c9ff68" stroke-width="3"/><circle cx="230" cy="126" r="17" fill="none" stroke="#62717b" stroke-width="2"/><path d="M104 72v110m-8-108h16m-16 108h16m254-112v40m-9-9h18" stroke="#f27050" stroke-width="2"/><path d="M355 43v49m-10-1h20m-20 0 10 19 10-19" fill="none" stroke="#f2f0e8" stroke-width="3"/><text x="73" y="132" fill="#c9ff68" font-size="12" font-family="monospace">Ø</text><text x="194" y="209" fill="#9ea8aa" font-size="11" font-family="monospace">CAD → CNC / VMC</text></svg><span class="art-stamp">06 / MANUFACTURING</span></div>
+            <div class="project-body"><div class="project-meta"><span>MANUFACTURING · CNC</span><span>06 — 06</span></div><h3>Spark-plug housing: CAD to CNC</h3><p>Refined a housing in 3D CAD, machined it on CNC/VMC, then verified dimensions with air, dial and slip gauges.</p><div class="project-bottom"><div class="tag-row"><span>3D CAD</span><span>CNC/VMC</span><span>Gauging</span></div><button class="project-open" type="button" data-project-open aria-haspopup="dialog">Open field note <span>↗</span></button></div></div>
+          </article>
+          <p class="empty-state" id="emptyState" hidden>No matching work. Try another term or category.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="current-section" aria-labelledby="currentTitle">
+      <div class="current-wrap">
+        <div class="current-marker"><span class="pulse-ring"></span><span class="mono-label">ON THE BENCH NOW</span></div>
+        <div class="current-copy"><div class="current-meta"><span>DEC 2026 — PRESENT</span><span>MARYLAND, USA</span></div><h2 id="currentTitle">Robotics Intern<br><em>Conveyor &amp; Automation Technologies</em></h2><p>Rewriting an MDR conveyor control program in Studio 5000 for an Allen-Bradley CompactLogix 5380 PLC. The sequence model above shows the shuttle logic in motion.</p><div class="current-points"><span>01 / Continuous shuttle sequence</span><span>02 / Photo-eye feedback and interlocks</span><span>03 / Direction changes at each end</span></div><div class="tag-row"><span>Studio 5000</span><span>CompactLogix 5380</span><span>Ladder logic</span><span>MDR</span></div></div>
+        <div class="current-graphic" aria-hidden="true"><span class="orbit orbit--one"></span><span class="orbit orbit--two"></span><span class="orbit orbit--three"></span><span class="graphic-center">PLC<br><b>5380</b></span><span class="graphic-label graphic-label--a">PE · 01</span><span class="graphic-label graphic-label--b">PE · 02</span><span class="graphic-label graphic-label--c">I/O →</span></div>
+      </div>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="section-wrap">
+        <div class="section-heading section-heading--story"><div><span class="section-kicker">02 / THE ROUTE HERE</span><h2>From inspection<br>to <em>robotics.</em></h2></div><p>I started in mechanical engineering and manufacturing, then moved through quality work into robotics. I still pay attention to how a machine is built, not just how it looks in a simulation.</p></div>
+        <div class="story-grid">
+          <div class="story-note"><span class="note-mark">“</span><p>I’m most at home where a drawing meets the shop floor: checking a part, tracing a fault, or making sure the machine follows its logic.</p><span class="mono-label">WORKING PRINCIPLE / 01</span></div>
+          <ol class="timeline">
+            <li><span class="timeline-date">2024 — 2026</span><div><h3>M.S. in Robotics</h3><p class="timeline-org">University of Delaware</p><p>Manipulator trajectories, ROS 2 mapping pipelines, SLAM and vision-based pose estimation.</p></div><span class="timeline-node"></span></li>
+            <li><span class="timeline-date">DEC 2023 — JUN 2024</span><div><h3>Mechanical Engineer</h3><p class="timeline-org">Bhuyantra Waste Management Pvt. Ltd.</p><p>Final checks and assembly support for leaf shredders: product readiness improved 18%, build readiness 15%, with 15–20% savings through component procurement.</p></div><span class="timeline-node"></span></li>
+            <li><span class="timeline-date">AUG 2021 — SEP 2023</span><div><h3>Quality Engineer</h3><p class="timeline-org">BEML Ltd.</p><p>Rotated through inspection, procurement and systems testing for metro coaches. Raised inspection throughput 15% and consistency 18%; reduced procurement follow-up delays 17% through SAP/SRM.</p></div><span class="timeline-node"></span></li>
+            <li><span class="timeline-date">NOV 2020 — AUG 2021</span><div><h3>Design Engineering Intern</h3><p class="timeline-org">Distinct Productivity Solutions Pvt. Ltd.</p><p>3D CAD optimization, CNC machining, Fanuc robot loading and gauge-based inspection.</p></div><span class="timeline-node"></span></li>
+            <li><span class="timeline-date">2016 — 2020</span><div><h3>B.E. in Mechanical Engineering</h3><p class="timeline-org">India</p></div><span class="timeline-node"></span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="capabilities-section" id="skills">
+      <div class="section-wrap">
+        <div class="section-heading"><div><span class="section-kicker">03 / CAPABILITIES</span><h2>Useful across<br><em>the whole job.</em></h2></div><p>I can follow a problem from the part itself to the logic that moves the machine.</p></div>
+        <div class="capability-grid">
+          <article class="capability"><span class="cap-number">01</span><h3>Controls &amp; automation</h3><p>Logic, sensing and machine sequencing.</p><div class="tag-row"><span>CompactLogix 5380</span><span>Studio 5000</span><span>Ladder logic</span><span>Interlocks</span><span>Delta PLC</span><span>Factory I/O</span><span>VFDs</span></div></article>
+          <article class="capability"><span class="cap-number">02</span><h3>Robotics &amp; perception</h3><p>Motion planning and sensor data workflows.</p><div class="tag-row"><span>ROS 2</span><span>MATLAB</span><span>ArUco vision</span><span>LiDAR / SLAM</span><span>KISS-ICP</span><span>Lanelet2</span><span>PCL</span><span>Gazebo</span></div></article>
+          <article class="capability"><span class="cap-number">03</span><h3>Quality &amp; inspection</h3><p>Measurement, testing and product readiness.</p><div class="tag-row"><span>Precision measurement</span><span>Air / dial / slip gauges</span><span>Systems testing</span><span>Pneumatics</span><span>Fluid power</span><span>SAP</span></div></article>
+          <article class="capability"><span class="cap-number">04</span><h3>Mechanical &amp; manufacturing</h3><p>From CAD intent to built hardware.</p><div class="tag-row"><span>3D CAD</span><span>AutoCAD</span><span>CNC / VMC</span><span>G/M codes</span><span>Mechanical assembly</span><span>Procurement</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-wrap"><span class="section-kicker">04 / CONTACT</span><div class="contact-main"><div><h2>Let’s talk about<br>the <em>work.</em></h2><p>For roles and projects in quality, controls or robotics, I’d be glad to talk.</p></div><a class="contact-arrow" href="mailto:yashasds25@gmail.com" aria-label="Email Yashas Suresh">↗</a></div><div class="contact-details"><div><span class="mono-label">EMAIL</span><a href="mailto:yashasds25@gmail.com">yashasds25@gmail.com</a></div><div><span class="mono-label">PHONE</span><a href="tel:+13027221161">+1 302-722-1161</a></div><div><span class="mono-label">LOCATION</span><span>Newark, Delaware</span></div><div><span class="mono-label">GITHUB</span><a href="https://github.com/Yashasds25" target="_blank" rel="noopener">Yashasds25 ↗</a></div><div><span class="mono-label">RÉSUMÉ</span><a href="assets/Yashas_Resume.pdf" target="_blank" rel="noopener">Download PDF ↗</a></div><button id="copyEmail" type="button">Copy email <span>⧉</span></button></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-mark" href="#top">YS</a><span>Yashas Devarahosahalli Suresh <i>·</i> Engineering portfolio</span><span class="footer-right">Built around real work <span>↗</span></span></footer>
+
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-shell"><button class="dialog-close" id="dialogClose" type="button" aria-label="Close project field note">×</button><div class="dialog-art" id="dialogArt"></div><div class="dialog-content"><span class="section-kicker" id="dialogCategory"></span><h2 id="dialogTitle"></h2><p id="dialogDescription"></p><div class="tag-row" id="dialogTags"></div><div class="dialog-footer"><span class="mono-label">PROJECT FIELD NOTE / YS</span><button class="text-link" id="dialogDone" type="button">Close note <span>×</span></button></div></div></div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
